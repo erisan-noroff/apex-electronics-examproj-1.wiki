@@ -33,3 +33,11 @@ Usage: H1 and H2
 ### Body
 Font type: Inter
 Usage: Navigation, body, buttons
+
+***
+
+## Spacing
+- xs: 8px (0.5rem)
+- sm: 16px (1rem)
+- md: 32px (2rem)
+- lg: 48px (3rem)

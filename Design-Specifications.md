@@ -26,9 +26,9 @@ Colour: #F9FAFB
 ***
 
 ## Typography
-### Headings
+### Headings and Logo
 Font type: Space Grotesk (sans-serif)
-Usage: H1 and H2
+Usage: H1, H2 and Logo
 
 ### Body
 Font type: Inter

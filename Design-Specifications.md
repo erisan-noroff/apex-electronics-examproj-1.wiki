@@ -6,7 +6,7 @@ All developers must adhere to these design specifications when implementing the 
 - Default: #2563EB
 - Hover: #1E40AF
 - Active: #1E3A8A
-- Usage: Navigation links, hyperlinks, primary buttons
+- Usage: Logo, navigation links, hyperlinks, primary buttons
 ### Body Text
 #### Primary
 - Colour: #1F2937

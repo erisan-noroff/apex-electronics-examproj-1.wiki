@@ -36,8 +36,12 @@ Usage: Navigation, body, buttons
 
 ***
 
-## Spacing
-- xs: 8px (0.5rem)
-- sm: 16px (1rem)
-- md: 32px (2rem)
-- lg: 48px (3rem)
+## Spacing (8-point scale)
+| Scale | Value | Usage |
+|-------|-------|-------|
+| 1 | 8px | Tight spacing (icon gaps, badges) |
+| 2 | 16px | General padding/margin (navbar, cards) |
+| 3 | 24px | Section dividers, comfortable padding |
+| 4 | 32px | Larger section separation |
+| 5 | 40px | Major content blocks |
+| 6 | 48px | Page-level structure |

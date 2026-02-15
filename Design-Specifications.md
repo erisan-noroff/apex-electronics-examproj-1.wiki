@@ -3,41 +3,41 @@ All developers must adhere to these design specifications when implementing the 
 
 ## Colour Palette
 ### Primary Blue
-- Default: #2563EB
-- Hover: #1E40AF
-- Active: #1E3A8A
-- Usage: Logo, navigation links, hyperlinks, primary buttons
+- **Default:** #2563EB
+- **Hover:** #1E40AF
+- **Active:** #1E3A8A
+- **Usage:** Logo, navigation links, hyperlinks, primary buttons
 ### Body Text
 #### Primary
-- Colour: #1F2937
-- Usage: Headings, product titles, body text, prices
+- **Colour:** #1F2937
+- **Usage:** Headings, product titles, body text, prices
 #### Secondary
-- Colour: #6B7280
-- Usage: Descriptions, placeholders and tags
+- **Colour:** #6B7280
+- **Usage:** Descriptions, placeholders and tags
 ### Accent Orange
-- Default: #F97316
-- Hover: #EA580C
-- Usage: CTA buttons and Discounts
+- **Default:** #F97316
+- **Hover:** #EA580C
+- **Usage:** CTA buttons and Discounts
 ### Borders
-Colour: #E5E7EB
+**Colour:** #E5E7EB
 ### Background
-Colour: #F9FAFB
+**Colour:** #F9FAFB
 
 ***
 
 ## Typography
 ### Headings and Logo
-Font: Space Grotesk (sans-serif)
-- Logo: Bold (700), 28px, 1px letter-spacing
-- H1: Bold (700), 32p
-- H2: Semibold (600), 24px
+**Font:** Space Grotesk (sans-serif)
+- **Logo:** Bold (700), 28px, 1px letter-spacing
+- **H1:** Bold (700), 32p
+- **H2:** Semibold (600), 24px
 
 ### Body
-Font: Inter (sans-serif)
-H3: Semibold (600), 20px
-Navigation Menu: Semibold (600), 18px
-Body: Regular (400), 16px
-Buttons: Semibold (600), 16px
+**Font:** Inter (sans-serif)
+- **H3:** Semibold (600), 20px
+- **Navigation Menu:** Semibold (600), 18px
+- **Body:** Regular (400), 16px
+- **Buttons:** Semibold (600), 16px
 ***
 
 ## Spacing (8-point scale)

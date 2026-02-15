@@ -2,20 +2,34 @@
 All developers must adhere to these design specifications when implementing the website. The design specifications are made by the UX/UI team and approved by the Product Owner.
 
 ## Colour Palette
-* #2563EB - Primary blue
-* #1E40AF - Primary blue (hover)
-* #F97316 - Accent orange
-* #EA580C - Accent orange (hover)
-* #1F2937 - Primary body text
-* #6B7280 - Secondary body text (Descriptions and Placeholders)
-* #E5E7EB - Borders
-* #F9FAFB - Background
+### Primary Blue
+- Default: #2563EB
+- Hover: #1E40AF
+- Active: #1E3A8A
+- Usage: Navigation links, hyperlinks, primary buttons
+### Body Text
+#### Primary
+- Colour: #1F2937
+- Usage: Headings, product titles, body text, prices
+#### Secondary
+- Colour: #6B7280
+- Usage: Descriptions, placeholders and tags
+### Accent Orange
+- Default: #F97316
+- Hover: #EA580C
+- Usage: CTA buttons and Discounts
+### Borders
+Colour: #E5E7EB
+### Background
+Colour: #F9FAFB
+
+***
 
 ## Typography
 ### Headings
 Font type: Space Grotesk (sans-serif)
-Applies to: H1 and H2
+Usage: H1 and H2
 
 ### Body
 Font type: Inter
-Applies to: Navigation, body, buttons
+Usage: Navigation, body, buttons

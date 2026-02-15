@@ -27,13 +27,17 @@ Colour: #F9FAFB
 
 ## Typography
 ### Headings and Logo
-Font type: Space Grotesk (sans-serif)
-Usage: H1, H2 and Logo
+Font: Space Grotesk (sans-serif)
+- Logo: Bold (700), 28px, 1px letter-spacing
+- H1: Bold (700), 32p
+- H2: Semibold (600), 24px
 
 ### Body
-Font type: Inter
-Usage: Navigation, body, buttons
-
+Font: Inter (sans-serif)
+H3: Semibold (600), 20px
+Navigation Menu: Semibold (600), 18px
+Body: Regular (400), 16px
+Buttons: Semibold (600), 16px
 ***
 
 ## Spacing (8-point scale)

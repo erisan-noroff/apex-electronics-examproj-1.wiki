@@ -31,7 +31,7 @@ All developers must adhere to these design specifications when implementing the 
 ### Headings and Logo
 **Font:** Space Grotesk (sans-serif)
 - **Logo:** Bold (700), 28px, 1px letter-spacing
-- **H1:** Bold (700), 32p
+- **H1:** Bold (700), 32px
 - **H2:** Semibold (600), 24px
 
 ### Body

@@ -20,3 +20,7 @@ Final suggestion output: "Go with blue primary + grey secondary + vibrant accent
 * Blue for headers, navigation, links
 * Grey for text, borders, subtle elements
 * A vibrant colour (orange or coral) ONLY for important actions like "Add to Cart" buttons".
+
+## Product Carousel
+### Figma Design
+Wasn't quite sure how to create the image carousel in Figma. Tried to ask Claude and got some guidance. Ended up watching https://www.youtube.com/watch?v=4YFRYho3vuM instead through old fashioned Google searching.

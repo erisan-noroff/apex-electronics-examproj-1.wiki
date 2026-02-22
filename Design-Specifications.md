@@ -22,6 +22,8 @@ All developers must adhere to these design specifications when implementing the 
 **Colour:** #E5E7EB
 ### Background
 **Colour:** #F9FAFB
+### Card Background
+**Colour:** #FFFFFF
 ### Footer
 **Background Colour:** Body Text Primary
 **Text Colour:** Background

@@ -13,7 +13,7 @@ All developers must adhere to these design specifications when implementing the 
 - **Usage:** Headings, product titles, body text, prices
 #### Secondary
 - **Colour:** #6B7280
-- **Usage:** Descriptions, placeholders and tags
+- **Usage:** Descriptions, placeholders, original prices (when discounted)
 ### Accent Orange
 - **Default:** #F97316
 - **Hover:** #EA580C

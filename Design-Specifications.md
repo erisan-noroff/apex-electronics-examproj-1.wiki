@@ -28,18 +28,25 @@ All developers must adhere to these design specifications when implementing the 
 ***
 
 ## Typography
+
 ### Headings and Logo
 **Font:** Space Grotesk (sans-serif)
-- **Logo:** Bold (700), 28px, 1px letter-spacing
-- **H1:** Bold (700), 32px
-- **H2:** Semibold (600), 24px
+
+| | Desktop | Mobile |
+|---|---|---|
+| **Logo** | Bold (700), 28px, 1px letter-spacing | Bold (700), 24px, 1px letter-spacing |
+| **H1** | Bold (700), 32px | Bold (700), 28px |
+| **H2** | Semibold (600), 24px | Semibold (600), 20px |
 
 ### Body
 **Font:** Inter (sans-serif)
-- **H3:** Semibold (600), 20px
-- **Navigation Menu:** Semibold (600), 18px
-- **Body:** Regular (400), 16px
-- **Buttons:** Semibold (600), 16px
+
+| | Desktop | Mobile |
+|---|---|---|
+| **H3** | Semibold (600), 20px | Semibold (600), 18px |
+| **Navigation** | Semibold (600), 18px | Semibold (600), 16px |
+| **Body** | Regular (400), 16px | Regular (400), 14px |
+| **Buttons** | Semibold (600), 16px | Semibold (600), 14px |
 ***
 
 ## Spacing (8-point scale)

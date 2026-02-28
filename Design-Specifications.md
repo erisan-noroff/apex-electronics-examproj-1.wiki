@@ -27,6 +27,8 @@ All developers must adhere to these design specifications when implementing the 
 ### Footer
 **Background Colour:** Body Text Primary
 **Text Colour:** Background
+### Star Icons (reviews)
+**Colour:** #FBBF24
 ***
 
 ## Typography

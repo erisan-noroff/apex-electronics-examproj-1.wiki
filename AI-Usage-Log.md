@@ -1,6 +1,11 @@
 # Overview
 Our development team must log all AI usage here.
 
+## IMPORTANT!
+This Wiki is no longer being maintained. We are keeping it to keep track of Page history only.
+All edits going forward must be made to the files stored in the "docs" folder in the code repository.
+https://github.com/erisan-noroff/apex-electronics-examproj-1/tree/main/docs
+
 ## Planning Phase
 ### Analyse API data to pick store type
 Asked AI to inspect the data in [v2.api.noroff.dev/online-shop](https://v2.api.noroff.dev/online-shop) and tell me what e-commerce site options I have. I was already leaning towards an Electronics e-commerce site.

@@ -1,6 +1,11 @@
 # Apex Electronics Design Specifications
 All developers must adhere to these design specifications when implementing the website. The design specifications are made by the UX/UI team and approved by the Product Owner.
 
+## IMPORTANT!
+This Wiki is no longer being maintained. We are keeping it to keep track of Page history only.
+All edits going forward must be made to the files stored in the "docs" folder in the code repository.
+https://github.com/erisan-noroff/apex-electronics-examproj-1/tree/main/docs
+
 ## Colour Palette
 ### Primary Blue
 - **Default:** #2563EB
